@@ -14,12 +14,12 @@
 11. **What was something your character would have chatted to everyone about at the last camp or dinner that was missed in-game?**
     - The goal of this one is not for plot advancement or retconning particular moments, but quite the opposite. It’s really easy to gloss over the mundane moments in TTRPGs because we all want to push on with the story, but sometimes those mundane moments are what really connect us to our characters. The answer to this could be as simple as the quality of the boiled potatoes at dinner, or as comprehensive as a theory on the meaning of life from the character’s perspective. Just like the dreams question it can be used multiple times.
 12. **Does your character have a favorite idiom (or metaphor)?**
-13. **Which animal would your character trade places with for a day?**
+13. ~~**Which animal would your character trade places with for a day?**~~
 14. **What was your character’s education like?**
 15. **If your character had to give an 18 minute TED talk, what would the subject be?**
 16. **What is your character’s favorite part of where they grew up?**
 17. **What is your character’s _least_ favorite part of where they grew up?**
-18. **What is a _happy_ memory for your character?**
+18. ~~**What is a _happy_ memory for your character?**~~
 19. **What is a _sad_ memory for your character?**
 20. **Does your character have any plans or dreams for retirement from this life?**
 21. **Who is somebody your character can always turn to for help?**
