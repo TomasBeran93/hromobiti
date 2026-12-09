@@ -17,7 +17,7 @@
 13. ~~**Which animal would your character trade places with for a day?**~~
 14. **What was your character’s education like?**
 15. **If your character had to give an 18 minute TED talk, what would the subject be?**
-16. **What is your character’s favorite part of where they grew up?**
+16. ~~**What is your character’s favorite part of where they grew up?**~~
 17. **What is your character’s _least_ favorite part of where they grew up?**
 18. ~~**What is a _happy_ memory for your character?**~~
 19. **What is a _sad_ memory for your character?**
